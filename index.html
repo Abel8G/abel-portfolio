@@ -17,7 +17,11 @@
 <body>
 
     <header>
-        <h1>Abel Gebregziabher</h1>
+    <canvas id="logo" width="120" height="120">
+        Abel Gebregziabher logo
+    </canvas>
+
+    <h1>Abel Gebregziabher</h1>
         <!-- Replace this placeholder with your own image: images/profile.jpg -->
         <img src="images/profile.jpg" alt="Profile photo of Abel Gebregziabher" width="200" height="200">
 
@@ -63,7 +67,7 @@
 
     <main>
         <section id="about">
-            
+
             <h2>About Me</h2>
             <p>
                 Hello! My name is <strong>Abel Gebregziabher</strong>. I am a
@@ -222,6 +226,12 @@
     <label for="lvl-node">Node.js</label>
     <meter id="lvl-node" value="0.4" min="0" max="1"
         low="0.3" high="0.7" optimum="1">40%</meter>
+
+        <h3>My Skill Chart</h3>
+
+<canvas id="skillChart" width="300" height="150">
+    A chart showing my skill levels.
+</canvas>
 </p>
 
 
@@ -610,6 +620,62 @@
         </p>
 
     </footer>
+
+
+
+  <script>
+    const canvas = document.getElementById('logo');
+    const ctx = canvas.getContext('2d');
+
+    // 1. Deep navy background
+    ctx.fillStyle = "#0B1220";
+    ctx.fillRect(0, 0, 120, 120);
+
+    // 2. Electric cyan circle
+    ctx.beginPath();
+    ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+    ctx.fillStyle = "#22D3EE";
+    ctx.fill();
+
+    // 3. Initials
+    ctx.fillStyle = "#0B1220";
+    ctx.font = "bold 36px Arial";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("AG", 60, 62);
+</script>
+
+<script>
+    const chart = document.getElementById('skillChart');
+    const chartCtx = chart.getContext('2d');
+
+    // Background
+    chartCtx.fillStyle = "#0B1220";
+    chartCtx.fillRect(0, 0, 300, 150);
+
+    // HTML - 80%
+    chartCtx.fillStyle = "#22D3EE";
+    chartCtx.fillRect(25, 34, 32, 96);
+
+    // Python - 70%
+    chartCtx.fillRect(95, 46, 32, 84);
+
+    // JavaScript - 20%
+    chartCtx.fillRect(165, 106, 32, 24);
+
+    // Node.js - 40%
+    chartCtx.fillRect(235, 82, 32, 48);
+
+    // Labels
+    chartCtx.fillStyle = "white";
+    chartCtx.font = "11px Arial";
+    chartCtx.textAlign = "center";
+
+    chartCtx.fillText("HTML", 41, 145);
+    chartCtx.fillText("Python", 111, 145);
+    chartCtx.fillText("JavaScript", 181, 145);
+    chartCtx.fillText("Node.js", 251, 145);
+</script>
 </body>
 
 </html>
