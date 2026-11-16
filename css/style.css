@@ -1,4 +1,72 @@
+/* ---------- Color Palette ----------
+   Primary:    #0B1220
+   Secondary:  #22D3EE
+   Background: #F4F6F9
+   Text:       #263238
+   Accent:     #2563EB
+------------------------------------- */
+
+/* ---------- Root Font Size ---------- */
+html {
+    font-size: 16px;
+}
+
+/* ---------- Base ---------- */
 body {
-    background-color: #f4f6f9;
-    font-family: Arial, sans-serif;
+    background-color: #F4F6F9;
+    color: #263238;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+
+h2, h3 {
+    color: #2563EB;
+}
+
+mark {
+    background-color: rgba(34, 211, 238, 0.3);
+    color: #0B1220;
+}
+
+
+/* ---------- Font Sizes ---------- */
+
+h1 {
+     color: #0B1220;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+
+/* ---------- Text Styling ---------- */
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+blockquote {
+    font-style: italic;
+}
+
+code {
+    font-family: "Courier New", monospace;
 }
