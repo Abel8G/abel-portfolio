@@ -36,10 +36,12 @@
        
         <img src="images/profile.jpg" alt="Profile photo of Abel Gebregziabher" width="200" height="200">
 
-        <p><strong>Software Engineering Student</strong> | Aspiring Backend Developer</p>
+       <p class="tagline">
+    <strong>Software Engineering Student</strong> | Aspiring Backend Developer
+</p>
 
         
-<button type="button"
+<button type="button" class="btn"
     onclick="document.getElementById('hireDialog').showModal()">
     Hire me
 </button>
@@ -253,7 +255,7 @@
         <section id="projects">
             <h2>Projects</h2>
 
-            <article>
+            <article  class="card">
                 <h3>Employee Management API</h3>
                 <!-- Add a real screenshot at images/project-employee-api.png -->
                 <img src="images/project-employee-api.png" alt="Screenshot of the Employee Management API project"
@@ -266,7 +268,7 @@
                 <p><strong>Technologies:</strong> JavaScript, Node.js, Express.js</p>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>PostgreSQL Employee Database</h3>
                 <!-- Add a real screenshot at images/project-database.png -->
                 <img src="images/project-database.png" alt="Screenshot of PostgreSQL employee database exercises"
@@ -597,9 +599,9 @@
 
 <br><br>
 
-<button type="submit">Send Message</button>
+<<button type="submit" class="btn">Send Message</button>
 
-<button type="reset">Clear</button>
+<button type="reset" class="btn btn-secondary">Clear</button>
 
 </form>
 
